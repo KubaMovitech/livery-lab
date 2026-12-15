@@ -23,7 +23,7 @@ def read(p):
 def build():
     out, used = [], []
     for line in read(os.path.join(SRC, 'index.html')).splitlines(keepends=True):
-        m = INC.match(line.rstrip('\n'))
+        m = INC.match(line.rstrip('\r\n'))
         if not m:
             out.append(line); continue
         rel = m.group(1); p = os.path.join(SRC, rel)

@@ -1,0 +1,4 @@
+# A capo sempre LF, anche su Windows con core.autocrlf=true:
+# tools/build.py riconosce le righe "@@include" solo con LF, e lo SHA-256
+# di index.html in version.json va calcolato sul file con LF.
+* text=auto eol=lf
