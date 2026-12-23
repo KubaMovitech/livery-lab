@@ -1,13 +1,14 @@
 {
- "version": "2.4",
- "date": "2026-10-30",
+ "version": "2.5",
+ "date": "2026-12-23",
  "notes": [
-  "Lettura PSD, pezzi, riempimenti ed export in un Web Worker: l'interfaccia non si blocca più",
-  "Apertura dei template più veloce",
-  "Documento → Prestazioni con i tempi misurati"
+  "Studio creativo: concept, trame, grafiche e palette in un'unica raccolta con ricerca",
+  "8 palette da gara, 8 concept, 8 trame e 6 stili nuovi",
+  "Aspetto rinnovato, “Solo tela” e guida riducibile",
+  "Corretto l'aggiornamento dell'app aperta come file (controllo SHA-256 fallito)"
  ],
  "app": {
   "file": "index.html",
-  "sha256": "9da006f345903d45eeaddd88e9d7c5da4f9d1eb28deb1fe3e12aa2905ca3f48e"
+  "sha256": "91830aae0a23529d3a5401c10c7f317f50e2247dbe9c966823a0f57507cb3f2d"
  }
 }
